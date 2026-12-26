@@ -7,8 +7,11 @@ resolution-markers = [
 ]
 
 [options]
-exclude-newer = "2026-11-19T01:19:20.627314Z"
+exclude-newer = "2026-12-19T12:20:39.473859Z"
 exclude-newer-span = "P7D"
+
+[options.exclude-newer-package]
+variable = false
 
 [[package]]
 name = "ast-serialize"
@@ -378,7 +381,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "variable", git = "https://github.com/ry-yoshida-dev/Variable" }]
+requires-dist = [{ name = "variable", specifier = ">=0.1.0", index = "https://ry-yoshida-dev.github.io/python-index/simple/" }]
 
 [package.metadata.requires-dev]
 dev = [
@@ -400,4 +403,8 @@ wheels = [
 [[package]]
 name = "variable"
 version = "0.1.0"
-source = { git = "https://github.com/ry-yoshida-dev/Variable#afbf448aa4971de1c1de1f4f946d3d1a159b335e" }
+source = { registry = "https://ry-yoshida-dev.github.io/python-index/simple/" }
+sdist = { url = "https://github.com/ry-yoshida-dev/Variable/releases/download/v0.1.0/variable-0.1.0.tar.gz", hash = "sha256:618c0d0e6ec3b8110950c4070e640a10a74d42468a2075cdbadaca577bafbefe" }
+wheels = [
+    { url = "https://github.com/ry-yoshida-dev/Variable/releases/download/v0.1.0/variable-0.1.0-py3-none-any.whl", hash = "sha256:ba1416efbf1aca0d1bd895558fc28e9ae09b0d659a452cbe9db3a4551c9d80a9" },
+]
